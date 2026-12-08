@@ -1,2 +1,3 @@
-# flourishing-families
-Flourishing Families Network: overview for network leaders
+# Flourishing Families Network
+
+Overview for network leaders.
